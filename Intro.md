@@ -24,6 +24,8 @@
 
 [All-About-the-GAN](https://github.com/hollobit/All-About-the-GAN)
 
+[A Review on Deep Learning Techniques Applied to Semantic Segmentation](https://arxiv.org/abs/1704.06857)
+
 
 
 
