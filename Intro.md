@@ -1,3 +1,4 @@
+### Introduction to the CVPR Satellite Challange
 [DeepGlobe, CVPR 2018 - Satellite Challange](http://deepglobe.org/)
 
 [DeepGlobe Building Extraction Challenge](https://competitions.codalab.org/competitions/18544)
