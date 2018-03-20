@@ -22,6 +22,8 @@
 
 [Mask R-CNN for Object Detection and Segmentation](https://github.com/matterport/Mask_RCNN)
 
+[All-About-the-GAN](https://github.com/hollobit/All-About-the-GAN)
+
 
 
 
