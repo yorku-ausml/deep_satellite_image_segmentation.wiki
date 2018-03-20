@@ -2,6 +2,8 @@
 
 [DeepGlobe Building Extraction Challenge](https://competitions.codalab.org/competitions/18544)
 
+[Zhao Kang's Introduction](https://github.com/yorku-ausml/deep_aerial_image_segmentation/blob/master/doc/intro_20180320/Deep%20Globe%20Building%20Detection%20Challenge_KangZ%20hao_0320.pdf)
+</br>
 
 ### References (for DeepGlobe)
 [Winning Solution for the Spacenet Challenge: Joint Learning with OpenStreetMap](https://i.ho.lc/winning-solution-for-the-spacenet-challenge-joint-learning-with-openstreetmap.html)
@@ -9,6 +11,7 @@
 [Object Segmentation on SpaceNet via Multi-task Network Cascades (MNC)](https://medium.com/the-downlinq/object-segmentation-on-spacenet-via-multi-task-network-cascades-mnc-f1c89d790b42)
 
 [Topcoder: wleite's implementation](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/wleite)
+</br>
 
 
 ### References (General)
