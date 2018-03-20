@@ -26,6 +26,8 @@
 
 [A Review on Deep Learning Techniques Applied to Semantic Segmentation](https://arxiv.org/abs/1704.06857)
 
+[Introductory guide to Generative Adversarial Networks (GANs) and their promise](https://www.analyticsvidhya.com/blog/2017/06/introductory-generative-adversarial-networks-gans/)
+
 
 
 
