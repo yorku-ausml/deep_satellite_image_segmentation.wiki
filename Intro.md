@@ -17,12 +17,12 @@
 </br>
 
 
-#### Winning solutions of [SpaceNet Challenge 1 - Rio de Janeiro Building Footprint Extraction](http://crowdsourcing.topcoder.com/spacenet)
-1. [wleite](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/wleite)
-2. [marek.cygan](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/marek.cygan)
-3. [qinhaifang](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/qinhaifang)
-4. [fugusuki](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/fugusuki)
-5. [bic-user](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/bic-user)
+### Winning solutions of [SpaceNet Challenge 1 - Rio de Janeiro Building Footprint Extraction](http://crowdsourcing.topcoder.com/spacenet)
+[wleite](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/wleite)
+[marek.cygan](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/marek.cygan)
+[qinhaifang](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/qinhaifang)
+[fugusuki](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/fugusuki)
+[bic-user](https://github.com/SpaceNetChallenge/BuildingDetectors/tree/master/bic-user)
 
 ### References (General)
 [Semantic Segmentation using Fully Convolutional Networks over the years](https://meetshah1995.github.io/semantic-segmentation/deep-learning/pytorch/visdom/2017/06/01/semantic-segmentation-over-the-years.html)
