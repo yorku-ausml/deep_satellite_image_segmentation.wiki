@@ -3,17 +3,17 @@
 * Mask RCNN code: [Tensorflow-Keras MASK-RCNN](https://github.com/matterport/Mask_RCNN)
 
 ### [Step 2] Understanding data format
-* Expected to complete by **Apr 13 (Fri)**
+* Expected to complete by **Apr 12 (Thu)**
 * Data format of Input/Output of Mask RCNN
 * [Data format of Input/Output of DeepGlobe](https://community.topcoder.com/longcontest/?module=ViewProblemStatement&rd=16892&pm=14551)
 
 ### [Step 3] Converting data
-* Expected to complete by **Apr 16 (Mon)**
+* Expected to complete by **Apr 15 (Sun)**
 * Converting DeepGlobe data into Mask RCNN's one
 
 ### [Step 4] Training & Testing
 * Expected to complete by **Apr 19 (Thu)**
-* Converting DeepGlobe data into Mask RCNN's one
+* Making an initial result asap
 
 ### [Step 5] Writing a paper
 * Expected to complete by **Apr 26 (Thu)**
